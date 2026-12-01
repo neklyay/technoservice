@@ -32,9 +32,7 @@ export async function init() {
           await tx.exec(sql.replace(/^begin;|^commit;/gim, ""));
       });
     }
-    uid =
-      sessionStorage.getItem(demoSession) ||
-      "00000000-0000-4000-8000-000000000001";
+    uid = sessionStorage.getItem(demoSession);
     if (uid === "guest") uid = null;
   } else {
     if (
