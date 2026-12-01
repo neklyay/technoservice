@@ -1,2 +1,5 @@
-// demo — автономная учебная база; supabase — подключение организации.
-window.TS_CONFIG = { mode: "demo", url: "", publishableKey: "" };
+window.TS_CONFIG = {
+  mode: "supabase",
+  url: "https://migwkvgrmgjyvwlgfgdc.supabase.co",
+  publishableKey: "sb_publishable_1vd62lh3XLTmIMGNIJ7IQw_AROSmfYm"
+};
